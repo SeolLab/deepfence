@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>실시간 모니터링 | DeepFence</title>
+<meta name="description" content="들어오는 사진을 바로 검사해서, 보호한 앨범 사진의 유출과 얼굴 합성 의심을 알려 줘요.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="실시간 모니터링 | DeepFence">
+<meta property="og:description" content="들어오는 사진을 바로 검사해서, 보호한 앨범 사진의 유출과 얼굴 합성 의심을 알려 줘요.">
+<meta property="og:image" content="assets/img/og.png">
+<meta name="theme-color" content="#0F1E17">
+<link rel="icon" href="assets/img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/touch-icon.png">
+<link rel="preload" href="assets/fonts/df-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="app-body page-tool">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="topbar app-topbar">
+  <div class="topbar-inner app-topbar-inner">
+    <a class="brand" href="index.html" aria-label="DeepFence 처음 화면">
+      <img src="assets/img/mark.png" alt="" width="30" height="28">
+      <img class="brand-word" src="assets/img/wordmark.png" alt="DeepFence" width="114" height="17">
+    </a>
+    <span class="console-badge">콘솔</span>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="side">메뉴</button>
+    <nav class="top-links" aria-label="사이트">
+      <a href="index.html">서비스 소개</a>
+      <a href="tech.html">기술</a>
+    </nav>
+  </div>
+</header>
+<div class="app">
+  <aside id="side" class="side">
+    <nav aria-label="콘솔 메뉴">
+      <a href="console.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z"/></svg><span>홈</span></a>
+      <p class="side-group">앨범 서비스</p>
+      <a href="album.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="4" y="3" width="15" height="18" rx="2"/><path d="M8 3v18M11 8h5M11 12h5"/></svg><span>앨범 작업실</span></a>
+      <a href="studio.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 2.5 20 7v10l-8 4.5L4 17V7z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>사진 한 장 보호</span></a>
+      <p class="side-group">추적</p>
+      <a href="verify.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8"/></svg><span>출처 확인</span></a>
+      <a href="monitor.html" aria-current="page"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12 19 5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg><span>실시간 모니터링</span></a>
+      <p class="side-group">탐지</p>
+      <a href="detect.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3"/><circle cx="12" cy="10.5" r="3"/><path d="M7.5 17c1-2 2.6-3 4.5-3s3.5 1 4.5 3"/></svg><span>딥페이크 탐지</span></a>
+      <p class="side-group">대응</p>
+      <a href="respond.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 21s-7-4.4-7-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7 3.5C19 16.6 12 21 12 21z"/></svg><span>신고와 삭제 지원</span></a>
+      <p class="side-group">파일럿 도구</p>
+      <a href="lab.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9V3"/><path d="M7 15h10"/></svg><span>강건성 시험</span></a>
+      <a href="survey.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M8.5 10h7M8.5 14h7M8.5 18h4"/></svg><span>설문 세트</span></a>
+      <a href="registry.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 4h14v16H5z"/><path d="M9 4v16M12 9h4M12 13h4"/></svg><span>발급 대장</span></a>
+    </nav>
+    <p class="side-foot">파일럿 데모<br>사진은 이 브라우저 안에서만 처리돼요.</p>
+  </aside>
+  <main id="main" class="app-main">
+<div class="wrap tool">
+  <header class="tool-head">
+    <h1>실시간 모니터링</h1>
+    <p>들어오는 사진을 바로 검사해서, 보호한 앨범 사진의 유출과 얼굴 합성 의심을 알려 줘요.</p>
+  </header>
+
+  <div id="alertBox" aria-live="assertive"></div>
+
+  <section class="tiles" aria-label="모니터링 현황" style="margin-bottom:14px">
+    <div class="tile"><span class="k">검사한 사진</span><span class="v" id="sAll">0</span><span class="d" id="sAllD">감시를 켜면 쌓여요</span></div>
+    <div class="tile"><span class="k">보호 사진 발견</span><span class="v" id="sFound">0</span><span class="d">출처 ID가 읽힌 사진</span></div>
+    <div class="tile"><span class="k">합성 의심</span><span class="v" id="sFake">0</span><span class="d">얼굴 점수 0.7 이상</span></div>
+    <div class="tile"><span class="k">한 장 처리 시간</span><span class="v" id="sTime">–</span><span class="d">평균</span></div>
+  </section>
+
+  <div class="bench">
+    <div class="controls">
+      <section class="panel">
+        <h2 class="panel-title">사진이 들어오는 곳</h2>
+        <div class="src-list">
+          <div>
+            <strong>폴더 감시</strong>
+            <p class="hint">수집기가 사진을 모으는 폴더를 고르면, 새 사진이 들어올 때마다 바로 검사해요. 크롬과 엣지에서 돼요.</p>
+            <div class="row-btns" style="margin-top:8px">
+              <button type="button" class="btn btn-primary" id="watchBtn">폴더 고르기</button>
+              <button type="button" class="btn btn-ghost" id="unwatchBtn" disabled>감시 멈추기</button>
+            </div>
+            <p class="watch-state" id="watchState" style="margin-top:6px">감시하고 있지 않아요.</p>
+          </div>
+          <div>
+            <strong>붙여넣기와 끌어 놓기</strong>
+            <p class="hint">메신저에서 받은 사진이나 화면 캡처를 이 화면에서 Ctrl+V로 붙여넣어도 돼요.</p>
+            <label class="drop drop-sm" id="drop" style="margin-top:8px">
+              <input type="file" class="visually-hidden" multiple accept="image/jpeg,image/png,image/webp,image/bmp,image/gif">
+              <strong>사진 넣기</strong>
+              <span>여러 장도 돼요</span>
+            </label>
+          </div>
+          <div>
+            <strong>이미지 주소</strong>
+            <form id="urlForm" class="field" style="margin-top:8px">
+              <input type="url" id="urlIn" placeholder="https://example.com/photo.jpg" aria-label="이미지 주소">
+              <button type="submit" class="btn btn-ghost">가져오기</button>
+            </form>
+            <p class="fineprint" style="margin-top:6px">외부 가져오기를 막아 둔 사이트의 사진은 저장한 뒤 넣어 주세요.</p>
+          </div>
+        </div>
+      </section>
+      <section class="panel">
+        <h2 class="panel-title">검사와 알림</h2>
+        <label class="check"><input type="checkbox" id="faceCheck" checked>얼굴 합성 흔적도 검사하기</label>
+        <label class="check"><input type="checkbox" id="beep" checked>경고할 때 소리 내기</label>
+        <button type="button" class="btn btn-ghost" id="notifyBtn">브라우저 알림 켜기</button>
+      </section>
+    </div>
+
+    <section class="stage-col">
+      <div class="empty" id="empty">
+        <svg width="64" height="72" viewBox="0 0 64 72" aria-hidden="true"><path d="M32 3 L61 19.5 V52.5 L32 69 L3 52.5 V19.5 Z" fill="none" stroke="#A8D8A0" stroke-width="2"/><circle cx="32" cy="36" r="13" fill="none" stroke="#78C060" stroke-width="2"/><circle cx="32" cy="36" r="6" fill="none" stroke="#78C060" stroke-width="2"/><path d="M32 36 43 25" stroke="#78C060" stroke-width="2"/></svg>
+        <p>폴더를 고르거나 사진을 넣으면 검사 기록이 여기에 쌓여요.</p>
+      </div>
+      <section class="results" id="feedBox" hidden aria-labelledby="feedTitle">
+        <div class="chart-head">
+          <h2 id="feedTitle">검사 기록</h2>
+          <div class="row-btns">
+            <button type="button" class="btn btn-ghost btn-xs" id="revealAll" aria-pressed="false">사진 보기</button>
+            <button type="button" class="btn btn-ghost btn-xs" id="csvBtn">CSV로 저장</button>
+            <button type="button" class="btn btn-ghost btn-xs" id="clearBtn">비우기</button>
+          </div>
+        </div>
+        <ul class="feed" id="feed"></ul>
+      </section>
+    </section>
+  </div>
+
+  <p class="fineprint" style="margin-top:20px">실제 서비스에서는 서버의 수집기가 SNS와 커뮤니티의 공개 게시물에서 사진을 모아 이 단계로 넘겨요. 이 데모는 수집 단계 대신 폴더, 붙여넣기, 이미지 주소로 사진을 받아요. 사진은 이 브라우저 밖으로 나가지 않고, 기록에는 사진 없이 결과만 남아요.</p>
+</div>
+  </main>
+</div>
+<script type="module" src="assets/js/app/monitor.js"></script>
+</body>
+</html>

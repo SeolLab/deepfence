@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>신고와 삭제 지원 | DeepFence</title>
+<meta name="description" content="피해 사진을 지우고 신고하는 공식 창구를 안내하고, 낼 자료를 한 번에 정리해요.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="신고와 삭제 지원 | DeepFence">
+<meta property="og:description" content="피해 사진을 지우고 신고하는 공식 창구를 안내하고, 낼 자료를 한 번에 정리해요.">
+<meta property="og:image" content="assets/img/og.png">
+<meta name="theme-color" content="#0F1E17">
+<link rel="icon" href="assets/img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/touch-icon.png">
+<link rel="preload" href="assets/fonts/df-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="app-body page-tool">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="topbar app-topbar">
+  <div class="topbar-inner app-topbar-inner">
+    <a class="brand" href="index.html" aria-label="DeepFence 처음 화면">
+      <img src="assets/img/mark.png" alt="" width="30" height="28">
+      <img class="brand-word" src="assets/img/wordmark.png" alt="DeepFence" width="114" height="17">
+    </a>
+    <span class="console-badge">콘솔</span>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="side">메뉴</button>
+    <nav class="top-links" aria-label="사이트">
+      <a href="index.html">서비스 소개</a>
+      <a href="tech.html">기술</a>
+    </nav>
+  </div>
+</header>
+<div class="app">
+  <aside id="side" class="side">
+    <nav aria-label="콘솔 메뉴">
+      <a href="console.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z"/></svg><span>홈</span></a>
+      <p class="side-group">앨범 서비스</p>
+      <a href="album.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="4" y="3" width="15" height="18" rx="2"/><path d="M8 3v18M11 8h5M11 12h5"/></svg><span>앨범 작업실</span></a>
+      <a href="studio.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 2.5 20 7v10l-8 4.5L4 17V7z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>사진 한 장 보호</span></a>
+      <p class="side-group">추적</p>
+      <a href="verify.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8"/></svg><span>출처 확인</span></a>
+      <a href="monitor.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12 19 5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg><span>실시간 모니터링</span></a>
+      <p class="side-group">탐지</p>
+      <a href="detect.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3"/><circle cx="12" cy="10.5" r="3"/><path d="M7.5 17c1-2 2.6-3 4.5-3s3.5 1 4.5 3"/></svg><span>딥페이크 탐지</span></a>
+      <p class="side-group">대응</p>
+      <a href="respond.html" aria-current="page"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 21s-7-4.4-7-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7 3.5C19 16.6 12 21 12 21z"/></svg><span>신고와 삭제 지원</span></a>
+      <p class="side-group">파일럿 도구</p>
+      <a href="lab.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9V3"/><path d="M7 15h10"/></svg><span>강건성 시험</span></a>
+      <a href="survey.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M8.5 10h7M8.5 14h7M8.5 18h4"/></svg><span>설문 세트</span></a>
+      <a href="registry.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 4h14v16H5z"/><path d="M9 4v16M12 9h4M12 13h4"/></svg><span>발급 대장</span></a>
+    </nav>
+    <p class="side-foot">파일럿 데모<br>사진은 이 브라우저 안에서만 처리돼요.</p>
+  </aside>
+  <main id="main" class="app-main">
+<div class="wrap tool">
+  <header class="tool-head">
+    <h1>신고와 삭제 지원</h1>
+    <p>피해 사진을 지우고 신고하는 공식 창구를 안내하고, 낼 자료를 한 번에 정리해요.</p>
+  </header>
+
+  <div class="callout" id="fromNote" hidden></div>
+
+  <section aria-labelledby="chTitle">
+    <h2 id="chTitle" class="panel-title" style="margin-bottom:10px">지금 연락할 곳</h2>
+    <ul class="channels">
+      <li class="channel">
+        <h3>디지털성범죄피해자지원센터</h3>
+        <a class="tel" href="tel:02-735-8994">02-735-8994</a>
+        <p>합성물 삭제 지원, 상담, 수사와 법률 지원 연결을 한곳에서 해요. 365일 상담해요.</p>
+        <a href="https://d4u.stop.or.kr" target="_blank" rel="noopener">d4u.stop.or.kr</a>
+      </li>
+      <li class="channel">
+        <h3>여성긴급전화</h3>
+        <a class="tel" href="tel:1366">1366</a>
+        <p>디지털 성범죄 피해를 알리는 대표 전화예요. 밤에도 받아요.</p>
+      </li>
+      <li class="channel">
+        <h3>경찰</h3>
+        <a class="tel" href="tel:112">112</a>
+        <p>협박이나 돈 요구, 계속 퍼지는 상황이면 바로 신고해요. 사이버범죄는 온라인으로도 신고할 수 있어요.</p>
+        <a href="https://ecrm.police.go.kr" target="_blank" rel="noopener">ecrm.police.go.kr</a>
+      </li>
+      <li class="channel">
+        <h3>방송미디어통신심의위원회</h3>
+        <a class="tel" href="tel:1377">1377</a>
+        <p>합성물이 올라온 사이트의 삭제와 접속 차단을 요청해요.</p>
+        <a href="https://report.kocsc.or.kr" target="_blank" rel="noopener">report.kocsc.or.kr</a>
+      </li>
+      <li class="channel">
+        <h3>학교폭력 신고</h3>
+        <a class="tel" href="tel:117">117</a>
+        <p>학생이 만들거나 퍼뜨렸다면 학교와 함께 신고해요. 문자 #0117도 돼요.</p>
+      </li>
+    </ul>
+  </section>
+
+  <div class="grid-2" style="margin-top:28px">
+    <div class="stack">
+      <section class="panel">
+        <div class="step-head"><b>1</b><h2>증거부터 남기세요</h2></div>
+        <ul class="checklist" id="checklist">
+          <li><label><input type="checkbox" value="url">게시물 주소를 복사해 두기</label></li>
+          <li><label><input type="checkbox" value="cap">화면 전체를 캡처하기 (주소, 날짜, 올린 사람이 보이게)</label></li>
+          <li><label><input type="checkbox" value="file">사진이나 영상 파일을 저장하고 지우지 않기</label></li>
+          <li><label><input type="checkbox" value="cert">출처 확인서 받기 <a href="verify.html">출처 확인</a></label></li>
+          <li><label><input type="checkbox" value="nocontact">올린 사람에게 직접 연락하지 않기</label></li>
+          <li><label><input type="checkbox" value="school">학교 담당 선생님께 알리기</label></li>
+        </ul>
+        <p class="hint" id="checkCount" style="margin-top:10px"></p>
+      </section>
+
+      <section class="panel">
+        <div class="step-head"><b>2</b><h2>사건을 정리하세요</h2></div>
+        <form id="caseForm" class="stack" novalidate>
+          <fieldset class="seg">
+            <legend>상황</legend>
+            <div class="seg-opts">
+              <label><input type="radio" name="kind" value="fake" checked>합성물이 퍼졌어요</label>
+              <label><input type="radio" name="kind" value="leak">앨범 사진이 유출됐어요</label>
+              <label><input type="radio" name="kind" value="threat">협박을 받았어요</label>
+            </div>
+          </fieldset>
+          <div class="field-row">
+            <label class="field"><span>피해 대상</span>
+              <select name="who"><option>학생</option><option>교직원</option><option>졸업생</option><option>기타</option></select>
+            </label>
+            <label class="field"><span>발견한 때</span><input type="datetime-local" name="when"></label>
+          </div>
+          <label class="field"><span>발견한 곳</span><input name="where" maxlength="80" placeholder="예: 메신저 단체방, 커뮤니티 이름" autocomplete="off"></label>
+          <label class="field"><span>게시물 주소</span><input name="url" type="url" maxlength="400" placeholder="https://" autocomplete="off"></label>
+          <details class="adv" id="evid">
+            <summary>확인 결과 넣기</summary>
+            <div class="stack">
+              <label class="field"><span>출처 ID</span><input name="pid" maxlength="24" placeholder="DF-1234567-2026-003" autocomplete="off"></label>
+              <label class="field"><span>얼굴 합성 점수 (0~1)</span><input name="score" type="number" min="0" max="1" step="0.01" inputmode="decimal"></label>
+              <label class="field"><span>파일 SHA-256</span><input name="sha" maxlength="64" autocomplete="off"></label>
+            </div>
+          </details>
+          <fieldset class="seg">
+            <legend>요청할 것</legend>
+            <div class="checks">
+              <label class="check"><input type="checkbox" name="ask" value="del" checked>게시물 삭제와 유포 차단</label>
+              <label class="check"><input type="checkbox" name="ask" value="inv">수사 의뢰</label>
+              <label class="check"><input type="checkbox" name="ask" value="care">상담과 심리 지원</label>
+            </div>
+          </fieldset>
+          <label class="field"><span>더 적을 내용</span><textarea name="note" rows="3" maxlength="600"></textarea></label>
+        </form>
+      </section>
+    </div>
+
+    <section class="panel memo-panel" aria-labelledby="memoTitle">
+      <div class="step-head"><b>3</b><h2 id="memoTitle">낼 글을 받으세요</h2></div>
+      <div class="tabs" role="tablist" aria-label="글 종류">
+        <button type="button" role="tab" id="tAgency" aria-selected="true">기관 신고 메모</button>
+        <button type="button" role="tab" id="tPlatform" aria-selected="false">플랫폼 신고 글</button>
+      </div>
+      <pre class="doc-out" id="memo" aria-live="polite"></pre>
+      <div class="row-btns" style="margin-top:12px">
+        <button type="button" class="btn btn-primary" id="copyBtn">복사하기</button>
+        <button type="button" class="btn btn-ghost" id="saveBtn">텍스트 파일로 받기</button>
+      </div>
+      <p class="fineprint" style="margin-top:12px">이 화면은 신고를 대신 접수하지 않아요. 글을 복사해 위 창구나 플랫폼 신고 화면에 붙여 넣으세요. 넣은 내용은 이 브라우저 탭을 닫으면 사라져요.</p>
+    </section>
+  </div>
+</div>
+  </main>
+</div>
+<script type="module" src="assets/js/app/respond.js"></script>
+</body>
+</html>

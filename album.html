@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>앨범 작업실 | DeepFence</title>
+<meta name="description" content="학교별 앨범 프로젝트를 만들고, 반별 사진에 보호와 출처 ID를 넣어 납품 패키지로 받아요.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="앨범 작업실 | DeepFence">
+<meta property="og:description" content="학교별 앨범 프로젝트를 만들고, 반별 사진에 보호와 출처 ID를 넣어 납품 패키지로 받아요.">
+<meta property="og:image" content="assets/img/og.png">
+<meta name="theme-color" content="#0F1E17">
+<link rel="icon" href="assets/img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/touch-icon.png">
+<link rel="preload" href="assets/fonts/df-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="app-body page-tool">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="topbar app-topbar">
+  <div class="topbar-inner app-topbar-inner">
+    <a class="brand" href="index.html" aria-label="DeepFence 처음 화면">
+      <img src="assets/img/mark.png" alt="" width="30" height="28">
+      <img class="brand-word" src="assets/img/wordmark.png" alt="DeepFence" width="114" height="17">
+    </a>
+    <span class="console-badge">콘솔</span>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="side">메뉴</button>
+    <nav class="top-links" aria-label="사이트">
+      <a href="index.html">서비스 소개</a>
+      <a href="tech.html">기술</a>
+    </nav>
+  </div>
+</header>
+<div class="app">
+  <aside id="side" class="side">
+    <nav aria-label="콘솔 메뉴">
+      <a href="console.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z"/></svg><span>홈</span></a>
+      <p class="side-group">앨범 서비스</p>
+      <a href="album.html" aria-current="page"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="4" y="3" width="15" height="18" rx="2"/><path d="M8 3v18M11 8h5M11 12h5"/></svg><span>앨범 작업실</span></a>
+      <a href="studio.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 2.5 20 7v10l-8 4.5L4 17V7z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>사진 한 장 보호</span></a>
+      <p class="side-group">추적</p>
+      <a href="verify.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8"/></svg><span>출처 확인</span></a>
+      <a href="monitor.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12 19 5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg><span>실시간 모니터링</span></a>
+      <p class="side-group">탐지</p>
+      <a href="detect.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3"/><circle cx="12" cy="10.5" r="3"/><path d="M7.5 17c1-2 2.6-3 4.5-3s3.5 1 4.5 3"/></svg><span>딥페이크 탐지</span></a>
+      <p class="side-group">대응</p>
+      <a href="respond.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 21s-7-4.4-7-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7 3.5C19 16.6 12 21 12 21z"/></svg><span>신고와 삭제 지원</span></a>
+      <p class="side-group">파일럿 도구</p>
+      <a href="lab.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9V3"/><path d="M7 15h10"/></svg><span>강건성 시험</span></a>
+      <a href="survey.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M8.5 10h7M8.5 14h7M8.5 18h4"/></svg><span>설문 세트</span></a>
+      <a href="registry.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 4h14v16H5z"/><path d="M9 4v16M12 9h4M12 13h4"/></svg><span>발급 대장</span></a>
+    </nav>
+    <p class="side-foot">파일럿 데모<br>사진은 이 브라우저 안에서만 처리돼요.</p>
+  </aside>
+  <main id="main" class="app-main">
+<div class="wrap tool">
+  <header class="tool-head">
+    <h1>앨범 작업실</h1>
+    <p>학교별 프로젝트를 만들고, 반별 사진에 보호와 출처 ID를 넣어 납품 패키지로 받아요.</p>
+  </header>
+
+  <div class="bench">
+    <div class="controls">
+      <section class="panel">
+        <h2 class="panel-title">프로젝트</h2>
+        <ul class="proj-list" id="projList"></ul>
+        <details class="adv" id="newProj">
+          <summary>새 프로젝트 만들기</summary>
+          <form id="projForm" class="stack" novalidate>
+            <label class="field"><span>학교 이름</span><input name="school" maxlength="40" required placeholder="예: 새빛중학교" autocomplete="off"></label>
+            <label class="field"><span>학교 코드</span><input name="schoolCode" inputmode="numeric" maxlength="8" required placeholder="숫자 7자리, 예: 1234567" autocomplete="off"></label>
+            <div class="field-row">
+              <label class="field"><span>학년도</span><input name="year" type="number" min="2020" max="2083" inputmode="numeric" required></label>
+              <label class="field"><span>앨범 부수</span><input name="copies" type="number" min="1" max="100000" inputmode="numeric" placeholder="예: 320"></label>
+            </div>
+            <label class="field"><span>납품 예정일</span><input name="due" type="date"></label>
+            <button type="submit" class="btn btn-primary">프로젝트 만들기</button>
+          </form>
+        </details>
+      </section>
+
+      <section class="panel" id="photoPanel">
+        <h2 class="panel-title">사진</h2>
+        <label class="drop" id="drop">
+          <input type="file" id="files" class="visually-hidden" multiple accept="image/jpeg,image/png,image/webp,image/bmp">
+          <strong>사진이나 반별 폴더를 끌어 놓으세요</strong>
+          <span>‘3반’처럼 폴더 이름에 숫자가 있으면 그 반으로 묶어요.</span>
+        </label>
+        <div class="row-btns">
+          <label class="btn btn-ghost" for="folderIn">폴더 고르기</label>
+          <input type="file" id="folderIn" class="visually-hidden" webkitdirectory multiple>
+          <button type="button" class="btn btn-ghost" id="clearQueue" hidden>목록 비우기</button>
+        </div>
+        <label class="field"><span>폴더 없이 넣은 사진의 반</span><input id="defaultClass" type="number" min="0" max="1023" value="1" inputmode="numeric"></label>
+        <p class="file-info" id="queueInfo" hidden></p>
+      </section>
+
+      <section class="panel">
+        <h2 class="panel-title">보호 설정</h2>
+        <fieldset class="seg">
+          <legend>강도</legend>
+          <div class="seg-opts">
+            <label><input type="radio" name="strength" value="low">약하게</label>
+            <label><input type="radio" name="strength" value="std" checked>표준</label>
+            <label><input type="radio" name="strength" value="high">강하게</label>
+          </div>
+        </fieldset>
+        <fieldset class="seg">
+          <legend>처리</legend>
+          <div class="seg-opts">
+            <label><input type="radio" name="quality" value="fast" checked>빠르게</label>
+            <label><input type="radio" name="quality" value="std">표준</label>
+            <label><input type="radio" name="quality" value="fine">꼼꼼하게</label>
+          </div>
+        </fieldset>
+        <label class="field">
+          <span>막을 생성 모델</span>
+          <select name="target" id="target">
+            <option value="taesd">Stable Diffusion 1.5 계열</option>
+            <option value="taesdxl">SDXL 계열</option>
+            <option value="taef1">FLUX.1 계열</option>
+            <option value="none">생성 모델은 빼기</option>
+          </select>
+        </label>
+        <label class="check"><input type="checkbox" id="identity" checked>얼굴 교체 모델도 막기</label>
+        <label class="field">
+          <span>보호할 얼굴</span>
+          <select id="faces"><option value="largest">가장 큰 얼굴만 (개인 사진)</option><option value="all">찾은 얼굴 모두 (단체 사진)</option></select>
+        </label>
+        <fieldset class="seg">
+          <legend>파일 형식</legend>
+          <div class="seg-opts">
+            <label><input type="radio" name="format" value="jpg" checked>JPG (품질 95)</label>
+            <label><input type="radio" name="format" value="png">PNG</label>
+          </div>
+        </fieldset>
+      </section>
+
+      <div class="actions">
+        <button type="button" class="btn btn-primary btn-lg" id="runBtn" disabled>보호 처리 시작</button>
+        <button type="button" class="btn btn-ghost btn-lg" id="cancelBtn" hidden>멈추기</button>
+      </div>
+    </div>
+
+    <section class="stage-col">
+      <div class="empty" id="empty">
+        <svg width="64" height="72" viewBox="0 0 64 72" aria-hidden="true"><path d="M32 3 L61 19.5 V52.5 L32 69 L3 52.5 V19.5 Z" fill="none" stroke="#A8D8A0" stroke-width="2"/><rect x="21" y="20" width="22" height="30" rx="2" fill="none" stroke="#78C060" stroke-width="2"/><path d="M27 20v30" stroke="#78C060" stroke-width="2"/></svg>
+        <p>왼쪽에서 학교 프로젝트를 만들거나 골라 주세요.<br>프로젝트마다 학교 코드와 학년도가 출처 ID에 들어가요.</p>
+      </div>
+
+      <section class="results" id="projBox" hidden aria-labelledby="projName">
+        <div class="proj-head">
+          <h2 id="projName"></h2>
+          <div class="row-btns"><button type="button" class="btn btn-ghost btn-xs" id="delProj">프로젝트 지우기</button></div>
+        </div>
+        <dl class="kv" id="projSummary"></dl>
+        <div class="progress" id="progress" hidden>
+          <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-label="전체 진행"><span></span></div>
+          <p class="progress-text" aria-live="polite"></p>
+        </div>
+        <div class="table-wrap" id="qWrap" hidden>
+          <table class="table" id="qTable">
+            <thead><tr><th>파일</th><th class="r">반</th><th class="r">얼굴</th><th class="r">PSNR</th><th class="r">얼굴 인식 거리</th><th>출처 ID</th><th class="r">시간</th><th>상태</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <div class="panel" style="background:var(--pine-deep)">
+          <h3 class="panel-title">납품</h3>
+          <p class="hint">반별 폴더로 정리한 사진, 학교에 줄 보호 처리 확인서, 처리 기록을 한 압축 파일로 받아요. 사진 파일은 이 화면을 닫으면 사라지니 처리 뒤 바로 받아 두세요.</p>
+          <div class="row-btns" style="margin-top:10px">
+            <button type="button" class="btn btn-primary" id="zipBtn" disabled>납품 패키지 받기</button>
+            <button type="button" class="btn btn-ghost" id="certBtn" disabled>보호 처리 확인서 PDF</button>
+            <button type="button" class="btn btn-ghost" id="csvBtn" disabled>처리 기록 CSV</button>
+          </div>
+        </div>
+      </section>
+    </section>
+  </div>
+</div>
+  </main>
+</div>
+<script type="module" src="assets/js/app/album.js"></script>
+</body>
+</html>

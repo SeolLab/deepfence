@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>설문 세트 | DeepFence</title>
+<meta name="description" content="보호 전후 사진을 섞은 블라인드 비교 세트를 만들고, 이 화면에서 바로 시험해요.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="설문 세트 | DeepFence">
+<meta property="og:description" content="보호 전후 사진을 섞은 블라인드 비교 세트를 만들고, 이 화면에서 바로 시험해요.">
+<meta property="og:image" content="assets/img/og.png">
+<meta name="theme-color" content="#0F1E17">
+<link rel="icon" href="assets/img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/touch-icon.png">
+<link rel="preload" href="assets/fonts/df-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="app-body page-tool">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="topbar app-topbar">
+  <div class="topbar-inner app-topbar-inner">
+    <a class="brand" href="index.html" aria-label="DeepFence 처음 화면">
+      <img src="assets/img/mark.png" alt="" width="30" height="28">
+      <img class="brand-word" src="assets/img/wordmark.png" alt="DeepFence" width="114" height="17">
+    </a>
+    <span class="console-badge">콘솔</span>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="side">메뉴</button>
+    <nav class="top-links" aria-label="사이트">
+      <a href="index.html">서비스 소개</a>
+      <a href="tech.html">기술</a>
+    </nav>
+  </div>
+</header>
+<div class="app">
+  <aside id="side" class="side">
+    <nav aria-label="콘솔 메뉴">
+      <a href="console.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5V21h-6v-6H9v6H3z"/></svg><span>홈</span></a>
+      <p class="side-group">앨범 서비스</p>
+      <a href="album.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="4" y="3" width="15" height="18" rx="2"/><path d="M8 3v18M11 8h5M11 12h5"/></svg><span>앨범 작업실</span></a>
+      <a href="studio.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 2.5 20 7v10l-8 4.5L4 17V7z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg><span>사진 한 장 보호</span></a>
+      <p class="side-group">추적</p>
+      <a href="verify.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m20 20-4.8-4.8"/></svg><span>출처 확인</span></a>
+      <a href="monitor.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12 19 5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg><span>실시간 모니터링</span></a>
+      <p class="side-group">탐지</p>
+      <a href="detect.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3"/><circle cx="12" cy="10.5" r="3"/><path d="M7.5 17c1-2 2.6-3 4.5-3s3.5 1 4.5 3"/></svg><span>딥페이크 탐지</span></a>
+      <p class="side-group">대응</p>
+      <a href="respond.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 21s-7-4.4-7-10.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 7 3.5C19 16.6 12 21 12 21z"/></svg><span>신고와 삭제 지원</span></a>
+      <p class="side-group">파일럿 도구</p>
+      <a href="lab.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9V3"/><path d="M7 15h10"/></svg><span>강건성 시험</span></a>
+      <a href="survey.html" aria-current="page"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M8.5 10h7M8.5 14h7M8.5 18h4"/></svg><span>설문 세트</span></a>
+      <a href="registry.html"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 4h14v16H5z"/><path d="M9 4v16M12 9h4M12 13h4"/></svg><span>발급 대장</span></a>
+    </nav>
+    <p class="side-foot">파일럿 데모<br>사진은 이 브라우저 안에서만 처리돼요.</p>
+  </aside>
+  <main id="main" class="app-main">
+<div class="wrap tool">
+  <header class="tool-head">
+    <h1>설문 세트</h1>
+    <p>보호 전후 사진을 섞은 블라인드 비교 세트를 만들고, 이 화면에서 바로 시험해요.</p>
+  </header>
+
+  <div class="bench">
+    <div class="controls">
+      <section class="panel">
+        <h2 class="panel-title">사진 짝 맞추기</h2>
+        <label class="drop drop-sm" id="dropBefore">
+          <input type="file" class="visually-hidden" multiple accept="image/jpeg,image/png,image/webp,image/bmp">
+          <strong>보호 전 사진들</strong>
+          <span id="beforeCount">0장</span>
+        </label>
+        <label class="drop drop-sm" id="dropAfter">
+          <input type="file" class="visually-hidden" multiple accept="image/jpeg,image/png,image/webp,image/bmp">
+          <strong>보호 후 사진들</strong>
+          <span id="afterCount">0장</span>
+        </label>
+        <p class="hint">파일 이름으로 짝을 맞춰요. ‘사진1.jpg’와 ‘사진1_deepfence.jpg’가 한 짝이에요.</p>
+        <p class="file-info" id="pairInfo" hidden></p>
+      </section>
+      <section class="panel">
+        <h2 class="panel-title">세트 설정</h2>
+        <label class="field">
+          <span>내보낼 크기 (긴 변)</span>
+          <select name="long" id="long">
+            <option value="1600">1600px</option>
+            <option value="1080" selected>1080px</option>
+            <option value="0">원래 크기</option>
+          </select>
+        </label>
+        <p class="hint">두 사진을 같은 크기와 같은 JPG 품질(92)로 저장해서 파일 형식으로 구분되지 않게 해요.</p>
+      </section>
+    </div>
+
+    <section class="stage-col">
+      <div class="tabs" role="tablist" aria-label="설문 방식">
+        <button type="button" role="tab" aria-selected="true" aria-controls="tabMake" id="tMake">세트 내보내기</button>
+        <button type="button" role="tab" aria-selected="false" aria-controls="tabRun" id="tRun">이 화면에서 시험</button>
+      </div>
+
+      <section class="results" id="tabMake" role="tabpanel" aria-labelledby="tMake">
+        <h2>세트 내보내기</h2>
+        <p class="hint">짝마다 A와 B의 순서를 무작위로 섞어요. 답안표는 응답지와 따로 보관하세요.</p>
+        <ul class="hint list-tight">
+          <li>pairNN_A.jpg, pairNN_B.jpg: 응답자에게 보여 줄 사진</li>
+          <li>응답지.csv: 응답자가 고른 쪽과 차이 점수를 적는 표</li>
+          <li>답안표.csv: 어느 쪽이 보호 처리된 사진인지 적은 표</li>
+        </ul>
+        <div class="row-btns">
+          <button type="button" class="btn btn-primary" id="zipBtn" disabled>설문 세트 받기</button>
+        </div>
+      </section>
+
+      <section class="results" id="tabRun" role="tabpanel" aria-labelledby="tRun" hidden>
+        <div id="runIntro">
+          <h2>이 화면에서 시험</h2>
+          <p class="hint">응답자에게 화면을 넘겨 주세요. 짝마다 두 사진 중 보호 처리된 쪽을 고르고, 차이가 얼마나 보이는지 답해요.</p>
+          <label class="field field-inline"><span>응답자 번호 (이름 대신)</span><input id="who" maxlength="12" placeholder="예: T01"></label>
+          <div class="row-btns"><button type="button" class="btn btn-primary" id="startBtn" disabled>시험 시작</button></div>
+        </div>
+        <div id="trial" hidden>
+          <p class="hint" id="trialNo"></p>
+          <div class="blind" id="blind"></div>
+          <fieldset class="seg">
+            <legend>보호 처리된 사진은 어느 쪽인가요?</legend>
+            <div class="seg-opts" id="pick">
+              <label><input type="radio" name="pick" value="A">A</label>
+              <label><input type="radio" name="pick" value="B">B</label>
+              <label><input type="radio" name="pick" value="?">모르겠어요</label>
+            </div>
+          </fieldset>
+          <fieldset class="seg">
+            <legend>두 사진의 차이가 보이나요?</legend>
+            <div class="seg-opts wide" id="rate">
+              <label><input type="radio" name="rate" value="1">전혀 안 보여요</label>
+              <label><input type="radio" name="rate" value="2">거의 안 보여요</label>
+              <label><input type="radio" name="rate" value="3">조금 보여요</label>
+              <label><input type="radio" name="rate" value="4">잘 보여요</label>
+              <label><input type="radio" name="rate" value="5">확실히 보여요</label>
+            </div>
+          </fieldset>
+          <div class="row-btns"><button type="button" class="btn btn-primary" id="nextBtn" disabled>다음</button></div>
+        </div>
+        <div id="done" hidden>
+          <h2>시험 결과</h2>
+          <p class="verdict-text" id="doneText"></p>
+          <div class="row-btns">
+            <button type="button" class="btn btn-primary" id="resCsv">결과 CSV 받기</button>
+            <button type="button" class="btn btn-ghost" id="againBtn">다음 응답자</button>
+          </div>
+        </div>
+      </section>
+    </section>
+  </div>
+</div>
+  </main>
+</div>
+<script type="module" src="assets/js/app/survey.js"></script>
+</body>
+</html>
